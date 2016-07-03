@@ -1,0 +1,23 @@
+### Running in Debug
+
+This code requires Visual Studio 2015 and the extensibility tools (SDK) to be installed.
+
+Download and open the project.  Because the program will run in Visual Studio make these changes (Source control does not retain these settings).
+
+1) Open the Property Pages for the DomainValues project.
+2) Select the debug tab.
+3) Set the Start Action to *Start External Program* with the value *C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe*
+4) Set *Command Line Arguments* to */rootsuffix Exp*
+5) Save and run the program.
+
+### SQL Data Types
+
+The parser does not know anything about the underlying table and so cannot determine which datatypes to use.  Instead the SQL merge statement is created with every data item using the nvarchar format.
+
+This was chosen as most SQL types will implicitly convert from nvarchar. 
+
+![Conversion](https://github.com/dannyquinn/domainvalues/blob/master/img/Conversion.png)
+
+Image taken from [https://msdn.microsoft.com/en-us/library/ms191530.aspx?f=255&MSPPError=-2147217396](https://msdn.microsoft.com/en-us/library/ms191530.aspx?f=255&MSPPError=-2147217396)
+
+The types that do not implicitly convert (binaries) do not seem to be a good fit for this code due to the lengths of the data usually associated with these types.  For the time being, binary types are not supported.
