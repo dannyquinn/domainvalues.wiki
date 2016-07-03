@@ -47,15 +47,23 @@ The parser will check that each key value is unique and exists in the header row
 
 Data is just a placeholder keyword.  There are no parameters for this keyword and adding one will result in a validation error.
 
+![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax6.png)
+
 This keyword tells the parser that the next line contains the header row (or column list).
 
-*Header Row* 
+**Header Row**
 
 The Header Row contains a list of the columns to include in the merge statement.  Each column is separated by a pipe character (|).
 
+![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax7.png)
+
 To include a pipe character as part of a column name, escape it (\|).
 
+![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax8.png)
+
 Each column name should be unique.  A validation error will occur for any duplicate columns names.
+
+![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax9.png)
 
 **Data Row**
 
