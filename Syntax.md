@@ -10,6 +10,8 @@ The entire document is case insensitive except for the data values which will ap
 
 Comments can be used in the file by starting a line with the hash (#) character.  Note - comments at the end of lines is not supported.
 
+![Comment](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax2.png)
+
 **Table**
 
 Table must be the first keyword in each block.  It expects a single parameter, the name of the table that the merge statement will target.  The parser will validate that the parameter exists but not the parameter itself.
@@ -69,6 +71,10 @@ Each column name should be unique.  A validation error will occur for any duplic
 
 Immediately following the Header Row add the data rows.  Again each item is separated by a pipe.  The number of items must match the items in the header row.
 
+After any number of *Data Row* items you can repeat the headers an below.
+
+![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax11.png)
+
 As with the header row you can escape pipe characters to have them be treated as part of the data instead of a separator.
 
 ### Enumerations 
@@ -78,6 +84,8 @@ To include an enumeration in the output you need to add two additional keywords 
 **Enum**
 
 Enum expects at least one parameter, the name of the enumeration as it will appear in the code file.
+
+![Enum](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax12.png)
 
 On the same line you can also add the following parameters.  All parameters need to be separated by a space.
 
@@ -107,31 +115,27 @@ Acceptable values are...
 
 The flags keyword add a Flags attribute to the enumeration.  
 
+The order does not matter and the following is considered valid.
+
+![Enum](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax13.png)
+
 **Template** 
 
 The Template keyword is used to describe which data items to use for each enum member.  An enum member will be created for each data row in the template.
 
-The example below will use the value from the *MyValue* column as the name for each enum member.
+The example below demonstrates another feature.  In the sample data none of the columns contain values that are suitable for an enum member.  To solve this, add another column and end the column name with an asterisk.  This tells the parser to exclude this column when creating the SQL merge statement.
 
-```
-Template MyValue
-```
+![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax14.png)
 
 You can specify an initial value for each member with the following.
 
-```
-Template MyValue = MyID 
-```
+![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax15.png)
 
-And you can add a description with either of the examples below.
+And you can add a description.
 
-```
-Template [MyDesc] MyValue 
+![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax16.png)
 
-Template [MyDesc] MyValue = MyID 
-```
-
-These are the patterns that are recognised, anything else will cause a validation error.
+It is also valid to have a description and member name without the member init value.
 
 ### Document Level Options 
 
