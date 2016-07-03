@@ -6,11 +6,11 @@ Download and open the project.
 
 The program will not start in Visual Studio without the configuration changes below as source control does not hold these settings.
 
-1) Open the Property Pages for the DomainValues project.
-2) Select the debug tab.
-3) Set the Start Action to *Start External Program* with the value *C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe*
-4) Set *Command Line Arguments* to */rootsuffix Exp*
-5) Save and run the program.
+- Open the Property Pages for the DomainValues project.
+- Select the debug tab.
+- Set the Start Action to *Start External Program* with the value *C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe*
+- Set *Command Line Arguments* to */rootsuffix Exp*
+- Save and run the program.
 
 ### SQL Data Types
 
