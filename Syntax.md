@@ -12,6 +12,10 @@ Table dbo.Test
 
 The entire document is case insensitive except for the data values which will appear in the merge statement as they are entered.
 
+**Comments**
+
+Comments can be used in the file by starting a line with the hash (#) character.  Note - comments at the end of lines is not supported.
+
 **Table**
 
 Table must be the first keyword in each block.  It expects a single parameter, the name of the table that the merge statement will target.  The parser will validate that the parameter exists but not the parameter itself.
