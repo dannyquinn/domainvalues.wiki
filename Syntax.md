@@ -155,7 +155,24 @@ Both of these keywords are optional but if they are included, *Null As* has to b
 
 **Copy Sql To** 
 
-//TODO
+On the [Getting Started](Getting Started) page is an example that shows how to link the SQL file to a database project.  This works perfectly well and the *Copy Sql To* keyword simply offers another way of doing things rather than fixing a problem.
+
+*Copy Sql To* will create a copy of the SQL output and the location specified.  Note - this location must be a valid solution item not just a location on disk.
+
+It can be a folder or file.
+
+For example 
+
+```
+Copy Sql To Sample.Database\Scripts
+```
+
+Creates a new file in the Scripts folder of the Sample.Database project.  The paths are relative to the solution.
+
+If you change the content of the template and save the file both copies of the SQL file will be updated.  Also, renaming the template file will rename the files associated with it include this copy.
+
+One thing to note - If you delete the template file, a copied file will not automatically be deleted.  This must be done manually.
+
 
 
 
