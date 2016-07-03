@@ -4,7 +4,7 @@ This code requires Visual Studio 2015 and the extensibility tools (SDK) to be in
 
 Download and open the project.  
 
-The program will run in Visual Studio without the configuration changes below as source control does not hold these settings.
+The program will not start in Visual Studio without the configuration changes below as source control does not hold these settings.
 
 1) Open the Property Pages for the DomainValues project.
 2) Select the debug tab.
