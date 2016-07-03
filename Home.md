@@ -21,7 +21,7 @@ Download the vsix from the [Visual Studio Gallery](https://visualstudiogallery.m
 
 - [Getting Started](Getting Started)
 - Basic Syntax
-- Enumerations
+- [Enumerations](Enumerations)
 - [Document Options](Document Options)
 - [Syntax](Syntax)
 - [Misc](Misc)
