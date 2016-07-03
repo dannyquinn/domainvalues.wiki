@@ -14,6 +14,8 @@ Comments can be used in the file by starting a line with the hash (#) character.
 
 Table must be the first keyword in each block.  It expects a single parameter, the name of the table that the merge statement will target.  The parser will validate that the parameter exists but not the parameter itself.
 
+![Table](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax3.png)
+
 For example the following are all valid.
 
 ```
@@ -35,7 +37,11 @@ The merge statement needs to know how to compare the data in the file to the dat
 
 Separate each key value by a space.  
 
+![Key](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax4.png)
+
 The parser will check that each key value is unique and exists in the header row of the data block.  Note - the validation does not start until the header row in entered.
+
+![Key](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax5.png)
 
 **Data**
 
