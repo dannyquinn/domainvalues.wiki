@@ -57,7 +57,7 @@ The Header Row contains a list of the columns to include in the merge statement.
 
 ![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax7.png)
 
-To include a pipe character as part of a column name, escape it (\|).
+To include a pipe character as part of a column name, escape it (\\|).
 
 ![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax8.png)
 
