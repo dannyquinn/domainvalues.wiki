@@ -21,5 +21,5 @@ Download the vsix from the [Visual Studio Gallery](https://visualstudiogallery.m
 
 - [Getting Started](Getting Started)
 - [Syntax](Syntax)
-
+- [Misc](Misc)
 
