@@ -2,13 +2,7 @@
 
 As a minimum a template must consist of the following elements.
 
-```
-Table dbo.Test
-    Key ID 
-    Data 
-        | ID | Name       |
-        | 1  | Item1_Name |
-```
+![BasicStructure](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax1.png)
 
 The entire document is case insensitive except for the data values which will appear in the merge statement as they are entered.
 
