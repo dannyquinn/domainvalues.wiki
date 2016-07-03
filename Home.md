@@ -20,6 +20,9 @@ Download the vsix from the [Visual Studio Gallery](https://visualstudiogallery.m
 **Pages**
 
 - [Getting Started](Getting Started)
+- Basic Syntax
+- Enumerations
+- [Document Options](Document Options)
 - [Syntax](Syntax)
 - [Misc](Misc)
 
