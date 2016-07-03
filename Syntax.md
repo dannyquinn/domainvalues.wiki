@@ -135,7 +135,9 @@ And you can add a description.
 
 ![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax16.png)
 
-It is also valid to have a description and member name without the member init value.
+*It is also valid to have a description and member name without the member init value.*
+
+![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax17.png)
 
 ### Document Level Options 
 
