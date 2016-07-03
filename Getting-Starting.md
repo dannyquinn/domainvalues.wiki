@@ -42,7 +42,7 @@ There are various options when generating SQL including setting null and empty s
 
 **Adding an Enumeration**
 
-Go back to the template file and add the two additional lines below.
+Go back to the template file and add two additional lines before the data keyword.
 
 ```
 Enum Products 
