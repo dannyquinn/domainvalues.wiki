@@ -1,6 +1,6 @@
 **Installing the component and creating a file**
 
-Download and install the vsix from //TODO
+Download and install the vsix from the [Visual Studio Gallery](https://visualstudiogallery.msdn.microsoft.com/41adddea-6410-4e5f-b36b-a8c31146d6ab?SRC=Home)
 
 Open a C# or Visual Basic project and open the new item dialog.  The Domain Values template is located in the Data category.
 
@@ -36,7 +36,7 @@ To use this file in a database project, create a post-deployment script as below
 
 ![Sql2](https://github.com/dannyquinn/domainvalues/blob/master/img/Sql2.png)
 
-There are various options when generating SQL including setting null and empty string behaviour and copying the SQL file into a database project.  See //TODO for more information.
+There are various options when generating SQL including setting null and empty string behaviour and copying the SQL file into a database project.  See the [Syntax](Syntax) page for more information.
 
 
 
@@ -55,7 +55,7 @@ Another file is created under the template containing the enumeration code.  The
 
 ![Enum2](https://github.com/dannyquinn/domainvalues/blob/master/img/Enum2.png)
 
-For more information on enumerations see //TODO
+For more information on enumerations see the [Syntax](Syntax) page for more information.
 
 
 
