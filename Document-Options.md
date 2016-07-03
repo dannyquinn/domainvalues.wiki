@@ -30,7 +30,7 @@ On the [Getting Started](Getting Started) page is an example that shows how to l
 
 *Copy Sql To* will create a copy of the SQL output and the location specified.  Note - this location must be a valid solution item not just a location on disk and it must be a folder.
 
-![Doc](https://github.com/dannyquinn/domainvalues/blob/master/img/Doc4.png)
+![Doc](https://github.com/dannyquinn/domainvalues/blob/master/img/Doc5.png)
 
 Creates a new file in the Scripts folder of the Sample.Database project.  The paths are relative to the solution.
 
