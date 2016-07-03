@@ -18,7 +18,9 @@ Intended to store domain values (or static data) for a database project.
 
 **Pages**
 
-[Getting Started](Getting Started)
+- [Getting Started](Getting Started)
+- SQL Options 
+- Enumeration Options 
 
 
 
