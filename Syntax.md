@@ -121,6 +121,37 @@ Template [MyDesc] MyValue = MyID
 
 These are the patterns that are recognised, anything else will cause a validation error.
 
+### Document Level Options 
+
+There are three options that you can specify at the top of a document that change behaviour.  These are *Space As*, *Null As* and *Copy Sql To*.
+
+**Space As & Null As**
+
+By default, the SQL parser treats an empty or blank cell as null rather than an empty string.  To have the SQL generate a space rather than a null, enter *$space* in the cell.
+
+To have the parser treat blank cells as spaces you can add the line 
+
+```
+Space As Default
+```
+
+To the top of the file.  If this option is specified and you want to include a null value, use $null.
+
+As well as specifying default you can also pick a custom token to represent a space.
+
+```
+Space As MySpaceToken
+```
+
+When using a custom token the default null behaviour remains the same.
+
+You can also set a custom token to indicate null values 
+
+```
+Null As MyNullToken 
+```
+
+
 
 
 
