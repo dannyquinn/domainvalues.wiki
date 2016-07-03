@@ -1,5 +1,3 @@
-### SQL Data Types 
-
 The parser does not know anything about the underlying table and so cannot determine which datatypes to use.  Instead the SQL merge statement is created with every data item using the nvarchar format.
 
 This was chosen as most SQL types will implicitly convert from nvarchar. 
