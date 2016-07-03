@@ -16,5 +16,9 @@ Intended to store domain values (or static data) for a database project.
 - Options for handling nulls and spaces
 - Supports composite database keys
 
+**Pages**
+
+[Getting Started](Getting Started)
+
 
 
