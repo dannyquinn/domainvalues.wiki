@@ -6,7 +6,7 @@ Open a C# or Visual Basic project and open the new item dialog.  The Domain Valu
 
 ![Add Item Dialog](https://github.com/dannyquinn/domainvalues/blob/master/img/AddItem.png) 
 
-Enter a name and click Ok to create the item.  
+Enter a name and click Add to create the item.  
 
 
 
