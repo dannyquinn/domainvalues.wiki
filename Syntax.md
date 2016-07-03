@@ -95,4 +95,32 @@ Acceptable values are...
 
 The flags keyword add a Flags attribute to the enumeration.  
 
+**Template** 
+
+The Template keyword is used to describe which data items to use for each enum member.  An enum member will be created for each data row in the template.
+
+The example below will use the value from the *MyValue* column as the name for each enum member.
+
+```
+Template MyValue
+```
+
+You can specify an initial value for each member with the following.
+
+```
+Template MyValue = MyID 
+```
+
+And you can add a description with either of the examples below.
+
+```
+Template [MyDesc] MyValue 
+
+Template [MyDesc] MyValue = MyID 
+```
+
+These are the patterns that are recognised, anything else will cause a validation error.
+
+
+
 
