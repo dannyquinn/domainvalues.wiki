@@ -151,6 +151,13 @@ You can also set a custom token to indicate null values
 Null As MyNullToken 
 ```
 
+Both of these keywords are optional but if they are included, *Null As* has to be the first line in the file followed by *Space As* and both must appear before a *Table* keyword.
+
+**Copy Sql To** 
+
+//TODO
+
+
 
 
 
