@@ -54,9 +54,7 @@ Another file is created under the template containing the enumeration code.  The
 
 ![Enum2](https://github.com/dannyquinn/domainvalues/blob/master/img/Enum2.png)
 
-For more information on enumerations see the [Syntax](Syntax) page for more information.
-
-
+For more information see the [Enumerations](Enumerations) page.
 
 **Additional**
 
