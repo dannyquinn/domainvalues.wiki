@@ -69,7 +69,7 @@ Each column name should be unique.  A validation error will occur for any duplic
 
 Immediately following the Header Row add the data rows.  Again each item is separated by a pipe.  The number of items must match the items in the header row.
 
-After any number of *Data Row* items you can repeat the headers an below.
+After any number of *Data Row* items, you can repeat the headers as below.
 
 ![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax11.png)
 
