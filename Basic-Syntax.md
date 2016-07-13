@@ -39,7 +39,7 @@ Separate each key value by a space.
 
 ![Key](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax4.png)
 
-The parser will check that each key value is unique and exists in the header row of the data block.  Note - the validation does not start until the header row in entered.
+The parser will check that each key value is unique and exists in the header row of the data block.  The validation does not start until the header row has been entered.
 
 ![Key](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax5.png)
 
