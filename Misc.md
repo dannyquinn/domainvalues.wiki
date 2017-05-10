@@ -1,6 +1,6 @@
 ### Running in Debug
 
-This code requires Visual Studio 2015 and the extensibility tools (SDK) to be installed.
+This code requires Visual Studio 2015 or 2017, and the extensibility tools (SDK) to be installed.
 
 Download and open the project.  
 
