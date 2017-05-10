@@ -34,7 +34,7 @@ On the [Getting Started](Getting-Started) page is an example that shows how to l
 
 Creates a new file in the Scripts folder of the Sample.Database project.  The paths are relative to the solution.
 
-If you change the content of the template and save the file both copies of the SQL file will be updated.  Also, renaming the template file will rename the files associated with it include this copy.
+If you change the content of the template and save the file, both copies of the SQL file will be updated.  Also, renaming the template file will rename the child files and the copied file.
 
 One thing to note - If you delete the template file, a copied file will not automatically be deleted.  This must be done manually.
 
