@@ -36,7 +36,7 @@ To use this file in a database project, create a post-deployment script as below
 
 ![Sql2](https://github.com/dannyquinn/domainvalues/blob/master/img/Sql2.png)
 
-There are various options when generating SQL including setting null and empty string behaviour and copying the SQL file into a database project.  See the [Basic Syntax](Basic Syntax) page for more information.
+There are various options when generating SQL including setting null and empty string behaviour and copying the SQL file into a database project.  See the [Basic Syntax](Basic-Syntax) page for more information.
 
 
 **Adding an Enumeration**
