@@ -38,4 +38,4 @@ If you change the content of the template and save the file, both copies of the 
 
 One thing to note - If you delete the template file, a copied file will not automatically be deleted.  This must be done manually.
 
-As with the *Null As* and *Space As* keywords, *Copy Sql To* is optional but if it is used then it must appear after any *Null As*, *Space As* lines and before any *Table* keywords.
+As with the *Null As* and *Space As* keywords, *Copy Sql To* is optional.  It must appear after *Null As* and *Space As* (if used) and before the first *Table* keyword.
