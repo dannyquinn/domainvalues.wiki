@@ -8,7 +8,7 @@ The program will not start in Visual Studio without the configuration changes be
 
 - Open the Property Pages for the DomainValues project.
 - Select the debug tab.
-- Set the Start Action to *Start External Program* with the value *C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe*
+- Set the Start Action to *Start External Program* with the value *C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe* (Change 14.0 to 15.0 if using VS2017).
 - Set *Command Line Arguments* to */rootsuffix Exp*
 - Save and run the program.
 
