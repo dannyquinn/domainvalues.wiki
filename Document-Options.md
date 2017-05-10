@@ -26,9 +26,9 @@ Both of these keywords are optional but if they are included, *Null As* has to b
 
 **Copy Sql To** 
 
-On the [Getting Started](Getting Started) page is an example that shows how to link the SQL file to a database project.  This works perfectly well and the *Copy Sql To* keyword simply offers another way of doing things rather than fixing a problem.
+On the [Getting Started](Getting-Started) page is an example that shows how to link the SQL file to a database project.  This works perfectly well and the *Copy Sql To* keyword simply offers another way of doing things rather than fixing a problem.
 
-*Copy Sql To* will create a copy of the SQL output and the location specified.  Note - this location must be a valid solution item not just a location on disk and it must be a folder.
+*Copy Sql To* will create a copy of the SQL output at the location specified.  Note - this location must be a valid solution folder.
 
 ![Doc](https://github.com/dannyquinn/domainvalues/blob/master/img/Doc5.png)
 
