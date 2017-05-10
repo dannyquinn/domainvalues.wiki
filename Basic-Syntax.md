@@ -1,4 +1,4 @@
-As a minimum a template must consist of the following elements.
+At a minimum a template must consist of the following elements.
 
 ![BasicStructure](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax1.png)
 
