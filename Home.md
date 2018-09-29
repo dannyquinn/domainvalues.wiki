@@ -1,5 +1,8 @@
 ## Domain Values Extension for Visual Studio
 
+[![Build status](https://ci.appveyor.com/api/projects/status/uobgrdh8dkaolofn?svg=true)](https://ci.appveyor.com/project/dannyquinn/domainvalues)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.txt)
+
 Download this extension from the [VSGallery](https://marketplace.visualstudio.com/items?itemName=DannyQuinn.DomainValues) or get the [CI build](http://vsixgallery.com/author/danny%20quinn).
 
 --------------------------------------------
