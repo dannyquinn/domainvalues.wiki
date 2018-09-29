@@ -1,76 +1,87 @@
 At a minimum, a template must consist of the following elements.
 
-![BasicStructure](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax1.png)
+![Detail Block1](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Block1.png)
 
-The entire document is case insensitive except for the data values which will appear in the merge statement as they are entered.
+This is called a block.
 
-**Comments**
+The entire document is case insensitive.
 
-Comments can be used in the file by starting a line with the hash (#) character.  Note - comments at the end of lines is not supported.
+#### Comments
 
-![Comment](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax2.png)
+Comments can be used in the file by starting a line with the hash (#) character.  
 
-**Table**
+![Detail Comment](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Comment.png)
 
-Table must be the first keyword in each block.  It expects a single parameter, the name of the table that the merge statement will target.  The parser will validate that the parameter exists but not the parameter itself.
+#### Table 
 
-![Table](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax3.png)
+Table must be the first keyword in each block.  
 
-For example the following are all valid.
+![Detail Table1](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/DetailTable1.png)
 
-```
-Table [dbo].[Test]
-Table Test 
-Table My Test 
-Table [My Test]
-```
+Table expects a single parameter, the name of the table that the data will be pushed to.
 
-Just because the name is valid in the template doesn't mean that it will be valid in the SQL statement.  In the above "Table My Table" would not be accepted by SQL Server.  
+The parser will validate that the parameter exists.
 
-Errors like this will be caught when the database project is compiled or when you attempt to publish the database.
+![Detail Table2](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/DetailTable2.png)
 
-**Key**
+#### Key 
 
-The *Key* keyword must always follow the *Table* keyword.
+Key always follows Table.  When creating the sql code the key is used to determine if a row should be created, updated or deleted.
 
-The merge statement needs to know how to compare the data in the file to the data in the target table.  Key expects at least one parameter but you can specify multiple key values if needed.
+Key expects at least one parameter
 
-Separate each key value by a space.  
+![Details Key1](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Key1.png)
 
-![Key](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax4.png)
+To provide multiple key values, separate each one with a space.
 
-The parser will check that each key value is unique and exists in the header row of the data block.  The validation does not start until the header row has been entered.
+![Detail Key2](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Key2.png)
 
-![Key](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax5.png)
+The parser checks that each key is unique.
 
-**Data**
+![Detail Key3](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Key3.png)
 
-Data is just a placeholder keyword.  There are no parameters for this keyword and adding one will result in a validation error.
+#### Data 
 
-![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax6.png)
+Data is just a placeholder keyword that lets the parser know that the next row contains the column names.
 
-This keyword tells the parser that the next line contains the header row (or column list).
+There are no parameters for this keyword.
 
-**Header Row**
+![Detail Data](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Data.png)
 
-The Header Row contains a list of the columns to include in the merge statement.  Each column is separated by a pipe character (|).
 
-![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax7.png)
+On the next line a list of the columns used by the sql statement and to create the enum.  Each column is separated by the pipe character (|).
 
-To include a pipe character as part of a column name, escape it (\\|).
+![Details Column1](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Column1.png)
 
-![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax8.png)
+Names must be unique.  
 
-Each column name should be unique.  A validation error will occur for any duplicate columns names.
+At this stage the parser will check to see if the parameters following 'Key' exist in the column list.  
 
-![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax9.png)
+![Details Column2](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Column2.png)
 
-**Data Row**
+After the column values comes the data. 
 
-Immediately following the Header Row add the data rows.  Again each item is separated by a pipe.  The number of items must match the items in the header row.
+Each time the pipe character is pressed the table will realign the data to ensure it stays readable.
 
-After any number of *Data Row* items, you can repeat the headers as below.
+![Details Column3](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Column3.png)
 
-![Data](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax11.png)
+If there are lots of rows of data then the column headers may not be visible, making it difficult to know what each column represents.
 
-As with the header row you can escape pipe characters to have them be treated as part of the data instead of a separator.
+![Details Column4](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Column4.png)
+
+The column headers can be added again to make reading easier.
+
+![Details Column5](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Column5.png)
+
+This can also be used to group related data.  In the next example, by CategoryID.
+
+![Details Column6](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Column6.png)
+
+To use the pipe ('|') character as part of the data instead of a separator, use \\|
+
+![Details Column7](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Column7.png)
+
+To add related data to several tables, create many blocks in the same file.
+
+![Details Column8](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Column8.png)
+
