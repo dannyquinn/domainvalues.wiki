@@ -1,59 +1,71 @@
-To include an enumeration in the output you need to add two additional keywords to the template file.  These keywords *Enum* and *Template* must be placed between the *Key* and *Data* keywords.  Both keywords need to be used and they need to appear in the correct order (*Enum* first, followed by *Template*).
+To add an enumeration two extra lines are required.  The first defines the enum attributes and the second how each item in the enumeration will be created.
 
-**Enum**
+Keywords **Enum** and **Template** must always appear together or not at all.  
 
-Enum expects at least one parameter, the name of the enumeration as it will appear in the code file.
+The example below shows an enum definition with all options specified.
 
-![Enum](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax12.png)
+![Detail Enum1](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum1.png)
 
-On the same line you can also add the following parameters.  All parameters need to be separated by a space.
+The resulting code file...
 
-*Access Type*
+![Detail Enum2](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum2.png)
 
-This can either be *public* or *internal*.  If not specified then the default is *public*.
+#### Enum 
 
-*Base Type* 
+Enum accepts between one and four parameters.  The order is not important but the name of the enum is required.
 
-The type the enumeration should inherit from.  If not specified then the default is *int*.
+![Detail Enum3](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum3.png)
 
-Acceptable values are...
+The flags parameter adds the [Flags] attribute to the enum to allow bitwise operators.
 
-- byte
-- sbyte
-- short
-- Int16
-- ushort
-- int
-- Int32
-- uint
-- long
-- Int64
-- ulong
+The base type can be specified as another parameter.  The default value is <span style="color:blue">int</span> as the base type.
 
-*Flags*
+Valid types are <span style="color:blue">byte</span>, <span style="color:blue">sbyte</span>, <span style="color:blue">short</span>, <span style="color:blue">Int16</span>, <span style="color:blue">ushort</span>, <span style="color:blue">int</span>, <span style="color:blue">Int32</span>, <span style="color:blue">uint</span>, <span style="color:blue">long</span>, <span style="color:blue">Int64</span> and <span style="color:blue">ulong</span>.
 
-The flags keyword add a Flags attribute to the enumeration.  
+The remaining parameter is the access modifier.  This is either <span style="color:blue">public</span> or <span style="color:blue">internal</span>.  The default is <span style="color:blue">public</span>.
 
-The order does not matter and the following is considered valid.
+As mentioned, order is not important and the following is valid.
 
-![Enum](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax13.png)
+![Detail Enum4](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum4.png)
 
-**Template** 
+#### Template 
 
-The Template keyword is used to describe which data items to use for each enum member.  An enum member will be created for each data row in the template.
+Template determines how each item in the enumeration is created.
 
-The example below demonstrates another feature.  In the sample data none of the columns contain values that are suitable for an enum member.  To solve this, add another column and end the column name with an asterisk.  This tells the parser to exclude this column when creating the SQL merge statement.
+Each item in the template must be a valid name from the column list.
 
-![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax14.png)
+For a basic enumeration use... 
 
-You can specify an initial value for each member with the following.
+![Detail Enum5](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum5.png)
 
-![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax15.png)
+Which creates...
 
-And you can add a description.
+![Detail Enum6](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum6.png)
 
-![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax16.png)
+to add initializer values...
 
-*It is also valid to have a description and member name without the member init value.*
+![Detail Enum7](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum7.png)
 
-![Template](https://github.com/dannyquinn/domainvalues/blob/master/img/Syntax17.png)
+or to add a description...
+
+![Detail Enum8](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum8.png)
+
+and for a description and initializer...
+
+![Detail Enum9](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum9.png)
+
+Finally, the product table defined below has no columns that are suitable for creating an enumeration.
+
+ID cannot be used as it starts with a number, and ProductName contains spaces.
+
+![Detail Enum10](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum10.png)
+
+In this case create another column with a suitable enumeration name and put an asterisk immediately after the column name.
+
+![Detail Enum11](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Enum11.png)
+
+The asterisk lets the parser know that this column should be ignored when creating the sql file.  Only ID and ProductName will be created in the sql file.
+
+![Details Sql1](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Sql1.png)
+
+
