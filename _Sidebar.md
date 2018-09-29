@@ -1,11 +1,11 @@
-* [[Home]]
+* **[[Home]]**
 
-* [[Getting-Started]]
+* **[[Getting-Started]]**
 
-* [[Basic-Syntax]]
+* **[[Basic-Syntax]]**
 
-* [[Enumerations]]
+* **[[Enumerations]]**
 
-* [[Document-Options]]
+* **[[Document-Options]]**
 
 * **[[Misc]]**
