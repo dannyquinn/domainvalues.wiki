@@ -1,17 +1,3 @@
-### Running in Debug
-
-This code requires Visual Studio 2015 or 2017, and the extensibility tools (SDK) to be installed.
-
-Download and open the project.  
-
-The program will not start in Visual Studio without the configuration changes below as source control does not hold these settings.
-
-- Open the Property Pages for the DomainValues project.
-- Select the debug tab.
-- Set the Start Action to *Start External Program* with the value *C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe* (Change 14.0 to 15.0 if using VS2017).
-- Set *Command Line Arguments* to */rootsuffix Exp*
-- Save and run the program.
-
 ### SQL Data Types
 
 The parser does not know anything about the underlying table and so cannot determine which datatypes to use.  Instead the SQL merge statement is created with every data item using the nvarchar format.
