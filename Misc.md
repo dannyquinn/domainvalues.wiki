@@ -4,7 +4,7 @@ The parser does not know anything about the underlying table and so cannot deter
 
 This was chosen as most SQL types will implicitly convert from nvarchar. 
 
-![Conversion](https://github.com/dannyquinn/domainvalues/blob/master/img/Conversion.png)
+![Conversion](https://github.com/dannyquinn/domainvalues/blob/master/Images/Wiki/Conversion.png)
 
 Image taken from [https://msdn.microsoft.com/en-us/library/ms191530.aspx?f=255&MSPPError=-2147217396](https://msdn.microsoft.com/en-us/library/ms191530.aspx?f=255&MSPPError=-2147217396)
 
