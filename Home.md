@@ -1,21 +1,20 @@
-## Domain Values Extension
+## Domain Values Extension for Visual Studio
 
-A Visual Studio extension for generating TSQL merge statements and optionally, enumerations from a template.
+Download this extension from the [VSGallery](https://marketplace.visualstudio.com/items?itemName=DannyQuinn.DomainValues) or get the [CI build](http://vsixgallery.com/author/danny%20quinn).
 
-Intended to store domain values (or static data) for a database project.
+--------------------------------------------
 
-Download the vsix from the [Visual Studio Gallery](https://visualstudiogallery.msdn.microsoft.com/41adddea-6410-4e5f-b36b-a8c31146d6ab?SRC=Home)
+An extension that makes synchronizing database lookup values and enumerations easier.
 
+### Features
 
-**Features**
-
-- Syntax Highlighting 
-- Validation 
+- Syntax Highlighting
+- Validation
 - Automatic alignment of tabular data
-- Works with C# and VB project types
-- Add multiple definitions to a file
-- Options for handling nulls and spaces
-- Supports composite database keys
+- Works with C# and Visual Basic project types
+- Multiple definitions per file 
+- Options for nulls and empty strings
+- Supports single and composite database keys
 
 **Pages**
 
@@ -24,4 +23,3 @@ Download the vsix from the [Visual Studio Gallery](https://visualstudiogallery.m
 - [Enumerations](Enumerations)
 - [Document Options](Document-Options)
 - [Misc](Misc)
-
