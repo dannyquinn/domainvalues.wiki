@@ -1,68 +1,69 @@
-**Installing the component and creating a file**
+### Getting Started
 
-Download and install the vsix from the [Visual Studio Gallery](https://visualstudiogallery.msdn.microsoft.com/41adddea-6410-4e5f-b36b-a8c31146d6ab?SRC=Home)
+In Visual Studio, open a C# or Visual Basic project and open the *Add New Item* dialog.
 
-Open a C# or Visual Basic project and open the new item dialog.  The Domain Values template is located in the Data category.
+![Dialog](https://github.com/dannyquinn/domainvalues/blob/master/Images/Dialog.png)
 
-![Add Item Dialog](https://github.com/dannyquinn/domainvalues/blob/master/img/AddItem.png) 
+In the *Data* section, select the **Domain values** item template, rename the file to Product.dv and then click Add.
 
-Enter a name and click Add to create the item.  
+A basic file is created from the template using the file name supplied.
 
+![Editor1](https://github.com/dannyquinn/domainvalues/blob/master/Images/Editor1.png)
 
+In the above example, the file is intended to populate the dbo.Product table.  
 
-**Basic SQL Template**
+After the Data keyword the column names are listed separated by the pipe character and each subsequent line represents one row of data.  As more lines or columns are added the table automatically formats to keep the columns aligned.
 
-In the document enter the following 
+The ProductID column also appears next to the *Key* keyword and so will be used to determine if a row should be created, updated or deleted.
+
+In the solution explorer, just under the newly created Product.dv file is a second file named Product.dv.sql.  This contains the sql statement generated from the contents of product.dv.  
+
+Every time the file is saved the sql file will be updated.  
+
+To add an enum to the project using the same values, replace the text in Product.dv with the following...
 
 ```
 Table dbo.Product
-    Key ProductID
+    Key ProductID 
+    Enum Products 
+    Template ProductName = ProductID 
     Data 
-        | ProductID | ProductName  |
-        | 1         | ProductOne   |
-        | 2         | ProductTwo   |
-        | 3         | ProductThree |
+        | ProductID | ProductName |
+        | 1         | ProductA    |
+        | 2         | ProductB    |
 ```
 
-and then save the document.
+When the file is saved another file will appear.  This contains the enumeration code and the language is determined by the project type.
 
-![Template 1](https://github.com/dannyquinn/domainvalues/blob/master/img/Template1.png)
+![Editor2](https://github.com/dannyquinn/domainvalues/blob/master/Images/Editor2.png)
 
-When the file is saved, a new file is created directly underneath the template file.  This file contains the generated merge statement.
+Open the Product.dv.cs file to view the enumeration.
 
-![Sql1](https://github.com/dannyquinn/domainvalues/blob/master/img/Sql1.png)
+![Editor3](https://github.com/dannyquinn/domainvalues/blob/master/Images/Editor3.png)
 
-To use this file in a database project, create a post-deployment script as below.
+The enum base type and access modifier can be changed, descriptions can be added to each member and the [Flags] attribute can be added.  
 
-![Sql2](https://github.com/dannyquinn/domainvalues/blob/master/img/Sql2.png)
+#### Using the generated sql file with a database project
 
-There are various options when generating SQL including setting null and empty string behaviour and copying the SQL file into a database project.  See the [Basic Syntax](Basic-Syntax) page for more information.
+Add a database project and create a product table and a post deployment script as below.
 
+![Editor4](https://github.com/dannyquinn/domainvalues/blob/master/Images/Editor4.png)
 
-**Adding an Enumeration**
+Build the solution and then right click the database project and select publish.  
 
-Go back to the template file and add two additional lines before the data keyword.
+Add the connection info and click the publish button.
 
-```
-Enum Products 
-Template ProductName = ProductID
-```
+Once complete the data from the products.dv file will be in the product table.
 
-![Enum1](https://github.com/dannyquinn/domainvalues/blob/master/img/Enum1.png)
+![SQl1](https://github.com/dannyquinn/domainvalues/blob/master/Images/sql1.png)
 
-Another file is created under the template containing the enumeration code.  The language is determined from the project.
+To keep all the database assets in the database project, use the *Copy sql to* command in the Product.dv file.  
 
-![Enum2](https://github.com/dannyquinn/domainvalues/blob/master/img/Enum2.png)
+The file can be copied to any folder in the solution (the folder must already exist).  
 
-For more information see the [Enumerations](Enumerations) page.
+![Editor5](https://github.com/dannyquinn/domainvalues/blob/master/Images/Editor5.png)
 
-**Additional**
+The copied file will be updated anytime a change is made.
 
-You can add as many templates to a file as you like.  This can be useful to ensure scripts run in a certain order, when one table is dependent on another.
-
-![Template2](https://github.com/dannyquinn/domainvalues/blob/master/img/Template2.png)
-
-Repeat the header column when you have a lot of data to improve readability or to categorise data.
-
-![Template3](https://github.com/dannyquinn/domainvalues/blob/master/img/Template3.png)
+----------------------------------------
 
