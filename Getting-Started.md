@@ -1,5 +1,3 @@
-### Getting Started
-
 In Visual Studio, open a C# or Visual Basic project and open the *Add New Item* dialog.
 
 ![Dialog](https://github.com/dannyquinn/domainvalues/blob/master/Images/Dialog.png)
